@@ -8,7 +8,7 @@
 - **ML & AI:** scikit-learn, pandas, OpenCV, MediaPipe, Gemini API, pgvector
 - **Design:** Figma, Canva
 
-## Watch My Snake for Me?
+## Watch my snake for me?
 
 <p align="center">
   <picture>
