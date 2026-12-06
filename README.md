@@ -1,7 +1,7 @@
 <img width="1200" height="360" alt="banner" src="https://github.com/user-attachments/assets/155436ce-38b5-41af-a593-73e75dac797d" />
 <h3 align="center">Striving to build projects with real-world impact. Currently exploring, wearable integration, ML, & computer vision :)</h3>
 
-## My Toolkit
+## My toolkit
 
 - **Languages:** Python, TypeScript, Java, C/C++, Swift, SQL, R, Swift
 - **Building:** React Native, Expo, Next.js, Supabase, Vercel, SwiftUI, Git, GitHub Actions
